@@ -14,7 +14,6 @@ Run one:
     export SEMURG_MCP_URL=http://127.0.0.1:4000/v1/mcp
     # the API token is never printed; read it into your shell (the installer's SUCCESS banner shows this line):
     export SEMURG_API_TOKEN="$(sudo grep '^SEMURG_API_TOKEN=' /etc/semurg/semurg.env | cut -d= -f2-)"
-    # a node in Docker: export SEMURG_API_TOKEN="$(docker exec semurg cat /var/lib/semurg/.api_token)"
     cd langchain && pip install -r requirements.txt && python demo.py
 
 | Framework | Status on r11.142.20261030.e037138 | Packages | File sha256 (first 16) |
