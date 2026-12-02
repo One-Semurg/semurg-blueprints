@@ -1,10 +1,13 @@
-# Semurg memory examples
+# Semurg blueprints
 
-Runnable programs that give an AI agent framework Semurg as its memory: the nine memory tools (remember, document, recall,
+Runnable programs that give an AI agent framework Semurg as its memory: the memory tools (remember, document, recall,
 relate, forget, context, status, export and import) over MCP or plain HTTP, against a Semurg node you run yourself.
 
 Each program runs its checked steps against a fresh node and prints the time of every call. The table says which release
 it last ran on, with which package versions, and the sha256 of the file that ran: the file in this repository is that file.
+
+On releases from r11.196 a connection lists five tools by default. These files call the others, so add the header
+`X-Semurg-Tools: all` to the program's connection, the one line the programs on https://one.semurg.io/agents carry.
 
 Install a node (requirements and supported systems): https://one.semurg.io/install. Every tool, route and call:
 https://one.semurg.io/llms.txt
